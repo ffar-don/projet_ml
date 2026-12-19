@@ -1,0 +1,4 @@
+modele,auc,recall,precision,f1,auc_ecart_type
+Regression logistique,0.672,0.623,0.235,0.341,0.044
+Gradient Boosting,0.628,0.524,0.216,0.306,0.045
+Random Forest,0.596,0.557,0.203,0.297,0.045

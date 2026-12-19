@@ -1,0 +1,99 @@
+{
+  "best_model": "Regression logistique",
+  "synthetic": true,
+  "target": "paludisme_positif",
+  "n_rows": 1584,
+  "prevalence": 0.15088383838383837,
+  "numeric": {
+    "age": [
+      15.0,
+      47.0,
+      27.0
+    ]
+  },
+  "categorical": {
+    "gestite": [
+      "Grande multigeste",
+      "Multigeste",
+      "Paucigeste",
+      "Primigeste"
+    ],
+    "moustiquaire_recue": [
+      "Non",
+      "Oui"
+    ],
+    "sp_doses": [
+      "3 doses ou plus",
+      "Moins de 3 doses"
+    ],
+    "statut_matrimonial": [
+      "Celibataire",
+      "Mariee"
+    ],
+    "instruction": [
+      "Non",
+      "Oui"
+    ]
+  },
+  "cv_results": [
+    {
+      "modele": "Regression logistique",
+      "auc": 0.672,
+      "recall": 0.623,
+      "precision": 0.235,
+      "f1": 0.341,
+      "auc_ecart_type": 0.044
+    },
+    {
+      "modele": "Gradient Boosting",
+      "auc": 0.628,
+      "recall": 0.524,
+      "precision": 0.216,
+      "f1": 0.306,
+      "auc_ecart_type": 0.045
+    },
+    {
+      "modele": "Random Forest",
+      "auc": 0.596,
+      "recall": 0.557,
+      "precision": 0.203,
+      "f1": 0.297,
+      "auc_ecart_type": 0.045
+    }
+  ],
+  "test_metrics": {
+    "auc": 0.722,
+    "recall": 0.708,
+    "precision": 0.276,
+    "f1": 0.398
+  },
+  "importance_in_sample": false,
+  "importances": {
+    "sp_doses": 0.11126277881040898,
+    "gestite": 0.07289343246592321,
+    "age": 0.026769671623296225,
+    "moustiquaire_recue": 0.01575472428748459,
+    "instruction": 0.006722428748451142,
+    "statut_matrimonial": 0.003750387236679109
+  },
+  "split": {
+    "total": 1584,
+    "total_positifs": 239,
+    "train": 1267,
+    "train_positifs": 191,
+    "test": 317,
+    "test_positifs": 48,
+    "pli_entrainement": [
+      1013,
+      1014
+    ],
+    "pli_validation": [
+      253,
+      254
+    ],
+    "pli_validation_positifs": [
+      38,
+      39
+    ]
+  }
+}

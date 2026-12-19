@@ -1,0 +1,113 @@
+{
+  "best_model": "Regression logistique",
+  "synthetic": true,
+  "target": "paludisme_positif",
+  "n_rows": 5764,
+  "prevalence": 0.1439972241498959,
+  "numeric": {},
+  "categorical": {
+    "age_enfant": [
+      "36-59 mois",
+      "6-35 mois"
+    ],
+    "zone": [
+      "Rurale",
+      "Urbaine"
+    ],
+    "taille_menage": [
+      "6 personnes ou moins",
+      "Plus de 6 personnes"
+    ],
+    "quintile": [
+      "Bas",
+      "Eleve",
+      "Moyen"
+    ],
+    "moustiquaire": [
+      "Non",
+      "Oui"
+    ],
+    "toilettes": [
+      "Aucune installation",
+      "Chasse d'eau",
+      "Latrine a fosse"
+    ],
+    "source_eau": [
+      "Eau courante",
+      "Eau non protegee",
+      "Eau protegee"
+    ],
+    "evacuation_eaux": [
+      "Bonne methode",
+      "Mauvaise methode"
+    ],
+    "logement": [
+      "Moderne",
+      "Traditionnel"
+    ]
+  },
+  "cv_results": [
+    {
+      "modele": "Regression logistique",
+      "auc": 0.762,
+      "recall": 0.732,
+      "precision": 0.266,
+      "f1": 0.391,
+      "auc_ecart_type": 0.019
+    },
+    {
+      "modele": "Gradient Boosting",
+      "auc": 0.755,
+      "recall": 0.744,
+      "precision": 0.264,
+      "f1": 0.39,
+      "auc_ecart_type": 0.019
+    },
+    {
+      "modele": "Random Forest",
+      "auc": 0.723,
+      "recall": 0.712,
+      "precision": 0.249,
+      "f1": 0.369,
+      "auc_ecart_type": 0.02
+    }
+  ],
+  "test_metrics": {
+    "auc": 0.797,
+    "recall": 0.771,
+    "precision": 0.298,
+    "f1": 0.43
+  },
+  "importance_in_sample": false,
+  "importances": {
+    "quintile": 0.09298989270150507,
+    "zone": 0.07609938233175864,
+    "source_eau": 0.05440271725198664,
+    "toilettes": 0.042320955554741725,
+    "age_enfant": 0.012977899439704066,
+    "logement": 0.010937824245309447,
+    "moustiquaire": 0.010528435932178542,
+    "evacuation_eaux": 0.00936313643632275,
+    "taille_menage": 0.007607023840040977
+  },
+  "split": {
+    "total": 5764,
+    "total_positifs": 830,
+    "train": 4611,
+    "train_positifs": 664,
+    "test": 1153,
+    "test_positifs": 166,
+    "pli_entrainement": [
+      3688,
+      3689
+    ],
+    "pli_validation": [
+      922,
+      923
+    ],
+    "pli_validation_positifs": [
+      132,
+      133
+    ]
+  }
+}
